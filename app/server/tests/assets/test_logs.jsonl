@@ -1,0 +1,8 @@
+{"timestamp": "2025-01-10T10:23:45Z", "level": "error", "user": {"id": 123, "name": "John Doe"}, "error": {"code": 500, "message": "Internal server error", "stack": ["line1: main.py:45", "line2: handler.py:89"]}}
+{"timestamp": "2025-01-10T10:24:12Z", "level": "info", "user": {"id": 456, "name": "Jane Smith"}, "message": "User login successful"}
+{"timestamp": "2025-01-10T10:25:30Z", "level": "warning", "user": {"id": 789, "name": "Bob Johnson", "role": "admin"}, "error": {"code": 404, "message": "Resource not found"}}
+{"timestamp": "2025-01-10T10:26:45Z", "level": "error", "user": {"id": 123, "name": "John Doe"}, "error": {"code": 503, "message": "Service unavailable", "stack": ["line1: api.py:123", "line2: service.py:456", "line3: database.py:789"]}, "retry_count": 3}
+{"timestamp": "2025-01-10T10:27:15Z", "level": "info", "message": "System health check passed"}
+{"timestamp": "2025-01-10T10:28:00Z", "level": "debug", "user": {"id": 999, "name": "Alice Cooper", "role": "developer", "team": "backend"}, "message": "Debugging session started", "session_id": "abc123"}
+{"timestamp": "2025-01-10T10:29:30Z", "level": "error", "user": {"id": 456, "name": "Jane Smith"}, "error": {"code": 401, "message": "Unauthorized access"}}
+{"timestamp": "2025-01-10T10:30:45Z", "level": "info", "user": {"id": 789, "name": "Bob Johnson", "role": "admin"}, "message": "Configuration updated", "config": {"theme": "dark", "notifications": true}}
